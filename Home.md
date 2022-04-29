@@ -28,13 +28,24 @@ lowest common dominiator of java-jpa and android-room.
 
 ### Definitions
 
-* Entities (from DDD) are persistable java classes
-  * They have platform/infrastructure dependant java annotations (for jpa/android-room)
-  * The entity-java-code does not depend on platform specific code (except the java-annotations)
-* Database-Entities can be persisted to a database-table through java-repository-interfaces.
+* **Entity** : Entities- (from DDD) are persistable java classes
+  * ... has platform/infrastructure dependant java annotations (for jpa/android-room)
+  * ... code does not depend on platform specific code (except the java-annotations)
+* **Database-Entity** : can be persisted to database-table through java-repository-interface.
   * There are android/jpa specific implementaions for the java-repository-interfaces.
-  * Restrictions imposed by android-room, K3b-Architecture specific
+  * Restrictions imposed by android-room, K3b-Architecture specific:
     * Database-Entities **can not contain** relation specific informations (like master-detail, one-to-many) except foreign keys
-* JSON-Entities can be persisted to the json file format including relation specific informations
+    * The **DDD-Root-Aggregate** contains master-detail-infos and therefore **is not** a Database-Entity. Instead there is a domain specific java class "AppWithDetails" that combines DDD-Root-Aggregate with pager (for lists)
+* **JSON-Entity** : 
+  * can be persisted to/from the json file format including relation specific informations.
+* **Service**
+  * used when more than one Entity-type are used/combined.
+  * usually platform independant
+* **Repository** A special type of Service used to/from persist Database-Entity to database-table
+  * ... contains a platform-independent java-interface
+  * ... is implemented by platform-specific code
+* **Module** (or library-module)
+  * ... is one jar-file (or for android specific code: one aar-file)
+  * ... can be used by other Modules or apps
 
 
