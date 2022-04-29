@@ -14,6 +14,7 @@ This github-repository contains
 This project is a Proof-Of-Concept for the k3b-Architecture.
 
 Goal: Write java code that is platform-independent as much as possible.
+
 Goal: Create Java-Entities that can be persisted to Databases android-room-SqLite and java-jpa-hsqldb.
 
 Platform-independent means same code (jar-library) for android and for spring-boot-jpa.
