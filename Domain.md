@@ -28,6 +28,8 @@ or [Ubiquitous Language](https://martinfowler.com/bliki/UbiquitousLanguage.html)
       * [App-Compatibility](Glossar#App-Compatibility) 
       * and download [APK-File](Glossar#APK-File)  
 
+![](/k3b/F-Droid-Universal-Catalog/wiki/images/domain.png)
+
 ## Confusion:
 
 The english word "repository" has different meanings:

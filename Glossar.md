@@ -26,10 +26,14 @@
   * Restrictions imposed by android-room, K3b-Architecture specific:
     * Database-Entities **can not contain** relation specific informations (like master-detail, one-to-many) except foreign keys
     * The **DDD-Root-Aggregate** contains master-detail-infos and therefore **is not** a Database-Entity. Instead there is a domain specific java class "AppWithDetails" that combines DDD-Root-Aggregate with pager (for lists)
+* <a name='Domain'>**[Domain]**</a> (or **FDroid Domain Model**) 
+  describes the concept of [App](Glossar#App), [APK-File](Glossar#APK-File), [Repo](Glossar#Repo), 
+  [Localized](Glossar#Localized) and [Version](Glossar#Version). For detais see [Domain explained](Domain).
 * <a name='Entity'>**[Entity]**</a> (Java) : Entities- (from DDD) are persistable java classes
 * <a name='fdroid'>**[fdroid]**</a>
   * A Server Software that manages one [Repo-Catalog](Glossar#Repo-Catalog) with android [App](Glossar#App)s and [APK-File](Glossar#APK-File)s
   * https://f-droid.org is the most popular [fdroid](Glossar#fdroid) server instance or [Repo](Glossar#Repo).
+* <a name='FDroid-Domain-Model'>**[FDroid-Domain-Model]**</a> see [Domain](Glossar#Domain)
 * <a name='fdroid-v1'>**[fdroid-v1]**</a> short for [Fdroid](Glossar#Fdroid) [JSON](Glossar#JSON) catalog format "v1"
 * <a name='index-v1.jar'>**[index-v1.jar]**</a> (alias for [zip](Glossar#zip)ed [Repo-Catalog](Glossar#Repo-Catalog) in fileformat [fdroid-v1](Glossar#fdroid-v1) )
   * Zipped-file containing the [Repo-Catalog](Glossar#Repo-Catalog). The zip contains [index-v1.json](Glossar#index-v1.json)
