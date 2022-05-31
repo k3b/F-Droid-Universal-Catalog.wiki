@@ -19,22 +19,27 @@
 * <a name='Category'>**[Category]**</a>
   * An [App](Glossar#App) can belong to one or more [Category](Glossar#Category)s
   * Example: Games, Internet, Connectivity, Graphics, Multimedia
-* <a name='Database-Entity'>**[Database-Entity]**</a> (Java) : an [Entity](Glossar#Entity) that can be persisted to database-table through java-repository-interface.
+* <a name='Database-Entity'>**[Database-Entity]**</a> (Java) : an [Entity](Glossar#Entity) that can 
+  be persisted to database-table through java-repository-interface.
   * ... has platform/infrastructure dependant java annotations (for jpa/android-room)
   * ... code does not depend on platform specific code (except the java-annotations)
   * There are android/jpa specific implementaions for the java-repository-interfaces.
   * Restrictions imposed by android-room, K3b-Architecture specific:
     * Database-Entities **can not contain** relation specific informations (like master-detail, one-to-many) except foreign keys
-    * The **DDD-Root-Aggregate** contains master-detail-infos and therefore **is not** a Database-Entity. Instead there is a domain specific java class "AppWithDetails" that combines DDD-Root-Aggregate with pager (for lists)
+    * The **DDD-Root-Aggregate** contains master-detail-infos and therefore **is not** a Database-Entity. 
+      Instead there is a domain specific java class "AppWithDetails" as DDD-Root-Aggregate for [App](Glossar#App)
+      with all its dependencies. 
+  * See also [Entity Page](Model-Architecture#Entity)
 * <a name='Domain'>**[Domain]**</a> (or **FDroid Domain Model**) 
   describes the concept of [App](Glossar#App), [APK-File](Glossar#APK-File), [Repo](Glossar#Repo), 
   [Localized](Glossar#Localized) and [Version](Glossar#Version). For detais see [Domain explained](Domain).
-* <a name='Entity'>**[Entity]**</a> (Java) : Entities- (from DDD) are persistable java classes
+* <a name='Entity'>**[Entity]**</a> (Java) : Entities- (from DDD) are persistable java classes. See also [Entity Page](Model-Architecture#Entity)
 * <a name='fdroid'>**[fdroid]**</a>
   * A Server Software that manages one [Repo-Catalog](Glossar#Repo-Catalog) with android [App](Glossar#App)s and [APK-File](Glossar#APK-File)s
   * https://f-droid.org is the most popular [fdroid](Glossar#fdroid) server instance or [Repo](Glossar#Repo).
 * <a name='FDroid-Domain-Model'>**[FDroid-Domain-Model]**</a> see [Domain](Glossar#Domain)
-* <a name='fdroid-v1'>**[fdroid-v1]**</a> short for [Fdroid](Glossar#Fdroid) [JSON](Glossar#JSON) catalog format "v1"
+* <a name='fdroid-v1'>**[fdroid-v1]**</a> short for [Fdroid](Glossar#Fdroid) [JSON](Glossar#JSON) catalog format "v1". 
+  For details see [V1Domain page](V1Domain) 
 * <a name='index-v1.jar'>**[index-v1.jar]**</a> (alias for [zip](Glossar#zip)ed [Repo-Catalog](Glossar#Repo-Catalog) in fileformat [fdroid-v1](Glossar#fdroid-v1) )
   * Zipped-file containing the [Repo-Catalog](Glossar#Repo-Catalog). The zip contains [index-v1.json](Glossar#index-v1.json)
     * See https://en.wikipedia.org/wiki/ZIP_(file_format)
@@ -42,10 +47,13 @@
   * Example: [Repo](Glossar#Repo).[Address](Glossar#Address) = "https://f-droid.org/repo" can be downloded from "https://f-droid.org/repo/index-v1.jar"
 * <a name='index-v1.json'>**[index-v1.json]**</a>  (alias for [Repo-Catalog](Glossar#Repo-Catalog) in fileformat [fdroid-v1](Glossar#fdroid-v1) )
   * contains the [fdroid-v1](Glossar#fdroid-v1) [Repo](Glossar#Repo)-Catalog in [JSON](Glossar#JSON) format.
+    For details see [V1Domain page](V1Domain)
 * <a name='JSON'>**[JSON]**</a> (Java) (JavaScript Object Notation)
-  * Is a technical open standard file format and data interchange format that uses human-readable.
+  * Is a technical open standard file format and data interchange format that is human-readable.
   * See https://en.wikipedia.org/wiki/JSON
-* <a name='JSON-Entity'>**[JSON-Entity]**</a> (Java) an [Entity](Glossar#Entity) that can be persisted to/from the [JSON](Glossar#JSON) file format including relation specific informations.
+* <a name='JSON-Entity'>**[JSON-Entity]**</a> (Java) an [Entity](Glossar#Entity) that can be persisted 
+  to/from the [JSON](Glossar#JSON) file format including relation specific informations.
+  JSON-Entities are used to import a [Repo-Catalog](Glossar#Repo-Catalog) from a [Repo](Glossar#Repo). 
 * <a name='Localized'>**[Localized]**</a>
   * Language specific Translation of infos about an [App](Glossar#App)
   * Example: en(=englisch) [App](Glossar#App) summary: "Large digital clock in 24 hour format"

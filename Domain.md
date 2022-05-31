@@ -1,6 +1,4 @@
-# Domain 
-
-## The Domain "App Catalog"
+## App-Catalog
 
 * You use an "App Catalog" to find, discover and download apps for your Android Smartphone or Android Tablet
   * i.e. find, discover, download a "Gallery app to show Photo Albums"
@@ -18,7 +16,7 @@ or [Ubiquitous Language](https://martinfowler.com/bliki/UbiquitousLanguage.html)
 * For Linux-Debian there is the "apt"-Software to manage "App Catalog" data
 * For Microsoft Window-10 there is "Microsoft Store" and "Microsoft App Center" 
 
-## Main Terms of the "FDroid" Domain
+## Entity
 
 * An [App](Glossar#App) or [APK-File](Glossar#APK-File) is a software that you can install on your Android Device.
 * FDroid [Repo](Glossar#Repo) (or "FDroid Repository" or "FDroid Android-App-Store") contains
@@ -29,6 +27,17 @@ or [Ubiquitous Language](https://martinfowler.com/bliki/UbiquitousLanguage.html)
       * and download [APK-File](Glossar#APK-File)  
 
 ![](/k3b/F-Droid-Universal-Catalog/wiki/images/domain.png)
+
+### Restrictions
+
+[Database-Entity](Glossar#Database-Entity)s can not contain relation specific informations 
+(like master-detail, one-to-many) except foreign keys.
+
+The DDD-Root-Aggregate contains master-detail-infos and therefore is not a Database-Entity.
+Instead there is a domain specific java class "AppWithDetails" as DDD-Root-Aggregate for [App](Glossar#App)
+with all its dependencies.
+
+This restriction is K3b-Architecture specific because android-room does not allow relation specific informations.
 
 ## Confusion:
 
