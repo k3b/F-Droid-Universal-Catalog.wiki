@@ -1,6 +1,8 @@
 
 ## Features
 
+TODO
+
 * Most of the java code is platform-independent
     * Platform-independent means same code (jar-library) for android and for spring-boot-jpa.
 
