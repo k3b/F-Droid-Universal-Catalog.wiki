@@ -20,8 +20,8 @@ Currently supported urls:
   * app_1.jpg = name of the phoneScreenshot
 * **[Repo](Glossar#Repo)-List** http://localhost:8080/Repo/repo  
 * **[Repo](Glossar#Repo)-Detail** http://localhost:8080/Repo/repo/100
-  * 100 = internal database-id which repo-icon to show
-* **[Repo](Glossar#Repo)-icon** http://localhost:8080/Repo/repo/100
+  * 100 = internal database-id which repo to show
+* **[Repo](Glossar#Repo)-icon** http://localhost:8080/Repo/repo/icons/repo_100.png
   * 100 = internal database-id which repo-icon to show
 
 Requirements
