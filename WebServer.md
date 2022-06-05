@@ -1,11 +1,34 @@
-F-Droid-Universal-Catalog : An "App Catalog" to find, discover and download apps for your Android Smartphone or Android Tablet.
+F-Droid-Universal-Catalog - WebServer : Use any internet browser to 
+find, discover and download apps for your Android Smartphone or Android Tablet.
 
-The sourccode is multiplatform: [native AndroidApp](AndroidApp), [WebServer to be used by any html-webbrowser](WebServer) and [Commandline app (CliApp)](CliApp).
+Currently supported urls:
 
-# WebServer
+* **[App](Glossar#App)-List** http://localhost:8080/App/app?page=0&q=gallery&v=23
+  * optional parameter q=gallery : **q**=query=fulltext search for "gallery"
+  * optional parameter v=23 : **v**=version=Find only apps that have a version that is 
+    compatible with sdk=23 (=Android-6=Marshmallow)
+  * optional parameter **page** =0 : used for paging
+* **[App](Glossar#App)-Detail** http://localhost:8080/App/app/3108
+  * 3108 = internal database-id which app to show
+* **[App](Glossar#App)-Detail** http://localhost:8080/App/app/com.simplemobiletools.gallery.pro
+  * com.simplemobiletools.gallery.pro  = [Packagename](Glossar#Packagename) of app to show
+* **[App](Glossar#App)-icon** http://localhost:8080/App/app/icons/com.simplemobiletools.gallery.pro.png  
+  * com.simplemobiletools.gallery.pro  = [Packagename](Glossar#Packagename) of icon to show
+* **[App](Glossar#App)-phoneScreenshot-image** http://localhost:8080/App/app/com.simplemobiletools.gallery.pro/en-US/phoneScreenshots/app_1.jpg
+  * com.simplemobiletools.gallery.pro  = [Packagename](Glossar#Packagename) of app to show
+  * en-US = [Localized language](Glossar#Localized) where the phoneScreenshot belongs to
+  * app_1.jpg = name of the phoneScreenshot
+* **[Repo](Glossar#Repo)-List** http://localhost:8080/Repo/repo  
+* **[Repo](Glossar#Repo)-Detail** http://localhost:8080/Repo/repo/100
+  * 100 = internal database-id which repo-icon to show
+* **[Repo](Glossar#Repo)-icon** http://localhost:8080/Repo/repo/100
+  * 100 = internal database-id which repo-icon to show
 
-See also
+Requirements
 
-[Setup web-development](Setup#web-development)
+* pc with a running hsqldb database
+* one or more imported [index-v1.jar](Glossar#index-v1.jar)s from a [Fdroid-Repo](Glossar#Repo)
+* pc with a running webserver
 
-TODO
+See [Setup web-development](Setup#web-development) for details.
+
