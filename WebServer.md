@@ -1,7 +1,7 @@
 F-Droid-Universal-Catalog - WebServer : Use any internet browser to 
 find, discover and download apps for your Android Smartphone or Android Tablet.
 
-Currently supported urls:
+## Currently supported urls:
 
 * **[App](Glossar#App)-List** http://localhost:8080/App/app?page=0&q=gallery&v=23
   * optional parameter q=gallery : **q**=query=fulltext search for "gallery"
@@ -24,11 +24,21 @@ Currently supported urls:
 * **[Repo](Glossar#Repo)-icon** http://localhost:8080/Repo/repo/icons/repo_100.png
   * 100 = internal database-id which repo-icon to show
 
-Requirements
+## Requirements
 
 * pc with a running hsqldb database
 * one or more imported [index-v1.jar](Glossar#index-v1.jar)s from a [Fdroid-Repo](Glossar#Repo)
 * pc with a running webserver
 
 See [Setup web-development](Setup#web-development) for details.
+
+## How to build
+
+This will generate fdroid-universal-web-server.jar
+
+```
+.\gradlew.bat clean bootJar
+```
+---
+
 

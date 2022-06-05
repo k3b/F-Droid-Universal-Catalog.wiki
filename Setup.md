@@ -10,7 +10,7 @@ I use Android-Studio with gradle build
 
 I use Microsoft VSCode with gradle build
 
-Web-Server uses Mustache template-engine because there is a mustache-java-lib that runs on android.
+Web-Server currently uses Mustache template-engine because there is a mustache-java-lib that runs on android.
 
 Requirements to run non-android code
 
@@ -35,4 +35,7 @@ Requirements to run non-android code
 * run non-android specific tests
   .\gradlew.bat clean testDebugUnitTest
 
-[Feature](Features)
+## Commandline-Development
+
+Same requirements as [Web-Development](#Web-Development)
+
