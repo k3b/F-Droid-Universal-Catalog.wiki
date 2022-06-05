@@ -12,7 +12,7 @@ The V1Domain defines [JSON-Entity](Glossar#JSON-Entity)s used by the [index-v1.j
 
 V1Entities are similar to [FDroid Domain Entities](Domain#Entity) with one big difference:
 
-* [V1 JSON Entities](Glossar#JSON-Entity) have master-detail-relations, [Database-Entity](Glossar#Database-Entity)s
+* [V1 JSON Entities](Glossar#JSON-Entity) have master-detail-relations, [Database-Entity](Glossar#Database-Entity)s do not have master-detail-relations.
 
 ## V1Import
 
