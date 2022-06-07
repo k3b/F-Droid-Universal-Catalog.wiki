@@ -29,6 +29,9 @@ The sourccode is multiplatform: [native AndroidApp](AndroidApp), [WebServer to b
 * Search for app-compatibility (matching minSdk,maxSdk)
   * available in api, [WebServer](WebServer)
   * not available yet in [AndroidApp](AndroidApp), [CliApp](CliApp)
+* Search for category
+  * available in api, [WebServer](WebServer)
+  * not available yet in [AndroidApp](AndroidApp), [CliApp](CliApp)
 
 TODO
 

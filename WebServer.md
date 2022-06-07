@@ -3,10 +3,11 @@ find, discover and download apps for your Android Smartphone or Android Tablet.
 
 ## Currently supported urls:
 
-* **[App](Glossar#App)-List** http://localhost:8080/App/app?page=0&q=gallery&v=23
+* **[App](Glossar#App)-List** http://localhost:8080/App/app?page=0&q=gallery&v=23&c=107
   * optional parameter q=gallery : **q**=query=fulltext search for "gallery"
   * optional parameter v=23 : **v**=version=Find only apps that have a version that is 
     compatible with sdk=23 (=Android-6=Marshmallow)
+  * optional parameter c=107 : **c**=categoryid: Find only apps that belongs to categoryid=107 (=System)
   * optional parameter **page** =0 : used for paging
 * **[App](Glossar#App)-Detail** http://localhost:8080/App/app/3108
   * 3108 = internal database-id which app to show
