@@ -26,10 +26,10 @@ The sourccode is multiplatform: [native AndroidApp](AndroidApp), [WebServer to b
   * sorted by "ranking" = in-packagename before in-name before in-summary before in-whats-new
   * available in api, [WebServer](WebServer), [CliApp](CliApp)
   * not available yet in [AndroidApp](AndroidApp)
-* Search for app-compatibility (matching minSdk,maxSdk)
+* Search with app-compatibility (matching minSdk,maxSdk)
   * available in api, [WebServer](WebServer)
   * not available yet in [AndroidApp](AndroidApp), [CliApp](CliApp)
-* Search for category
+* Search with category
   * available in api, [WebServer](WebServer)
   * not available yet in [AndroidApp](AndroidApp), [CliApp](CliApp)
 
