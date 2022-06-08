@@ -9,8 +9,11 @@ find, discover and download apps for your Android Smartphone or Android Tablet.
     compatible with sdk=23 (=Android-6=Marshmallow)
   * optional parameter c=107 : **c**=categoryid: Find only apps that belongs to categoryid=107 (=System)
   * optional parameter **page** =0 : used for paging
-* **[App](Glossar#App)-Detail** http://localhost:8080/App/app/3108
+* **[App](Glossar#App)-Detail** http://localhost:8080/App/app/3108?v=23&back=.....
   * 3108 = internal database-id which app to show
+  * optional parameter v=23 : **v**=version=Display only [Version](Glossar#Version)-infos that are 
+    compatible with sdk=23 (=Android-6=Marshmallow)
+  * optional parameter back=... : contains the current search-filter for the link **back** to [App](Glossar#App)-List
 * **[App](Glossar#App)-Detail** http://localhost:8080/App/app/com.simplemobiletools.gallery.pro
   * com.simplemobiletools.gallery.pro  = [Packagename](Glossar#Packagename) of app to show
 * **[App](Glossar#App)-icon** http://localhost:8080/App/app/icons/com.simplemobiletools.gallery.pro.png  
