@@ -1,6 +1,6 @@
 F-Droid-Universal-Catalog : An "App Catalog" to find, discover and download apps for your Android Smartphone or Android Tablet.
 
-* [Features](#features)
+* [Features](Features)
 * Apps
   * [Standalone, offline android app](AndroidApp)
   * [Web server](WebServer) that has the same features as the android app to be used with a web browser.
