@@ -5,14 +5,14 @@ find, discover and download apps for your Android Smartphone or Android Tablet.
 
 * **[App](Glossar#App)-List** http://localhost:8080/App/app?page=0&q=gallery&v=23&c=107
   * optional parameter q=gallery : **q**=query=fulltext search for "gallery"
-  * optional parameter v=23 : **v**=version=Find only apps that have a version that is 
-    compatible with sdk=23 (=Android-6=Marshmallow)
+  * optional parameter **minSdk**=23 : Display only [Version](Glossar#Version)-infos that are
+    at least compatible with [sdk](Glossar#MinSdk)=23 (=Android-6=Marshmallow)
   * optional parameter c=107 : **c**=categoryid: Find only apps that belongs to categoryid=107 (=System)
   * optional parameter **page** =0 : used for paging
-* **[App](Glossar#App)-Detail** http://localhost:8080/App/app/3108?v=23&back=.....
+* **[App](Glossar#App)-Detail** http://localhost:8080/App/app/3108?minSdk=23&back=.....
   * 3108 = internal database-id which app to show
-  * optional parameter v=23 : **v**=version=Display only [Version](Glossar#Version)-infos that are 
-    compatible with sdk=23 (=Android-6=Marshmallow)
+  * optional parameter **minSdk**=23 : Display only [Version](Glossar#Version)-infos that are
+    at least compatible with [sdk](Glossar#MinSdk)=23 (=Android-6=Marshmallow)
   * optional parameter back=... : contains the current search-filter for the link **back** to [App](Glossar#App)-List
 * **[App](Glossar#App)-Detail** http://localhost:8080/App/app/com.simplemobiletools.gallery.pro
   * com.simplemobiletools.gallery.pro  = [Packagename](Glossar#Packagename) of app to show

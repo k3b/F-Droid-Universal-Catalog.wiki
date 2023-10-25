@@ -62,7 +62,7 @@
   * A duplicate of a [Ropo](Glossar#Ropo) that allows to download under a different [Adress](Glossar#Adress) or url used for
     Load balancing.
   * see https://en.wikipedia.org/wiki/Load_balancing_(computing) for details
-* <a name='Mirror'>**[MinSdk]**</a> (technical term for device compatibility)
+* <a name='MinSdk'>**[MinSdk]**</a> (technical term for device compatibility)
   * Your Android device needs to have at least this Android-Version to be compatible with an [App](Glossar#App). 
   * MinSdk stands for "Minimal Required Android Version" or "Minimal Required Android SDK API Version"
   * Each Android Version has an Android-SDK-API-Version
