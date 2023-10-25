@@ -32,7 +32,11 @@ TODO
 
 Other android fdroid apps:
 
-droidi-fy       https://github.com/NeoApplications/Neo-Store/
-gdroid          https://gitlab.com/gdroid/gdroidclient/
-f-droid         https://gitlab.com/fdroid/fdroidclient
-fdroidclassic   https://git.bubu1.eu/Bubu/fdroidclassic
+* droidi-fy    
+  https://github.com/NeoApplications/Neo-Store/
+* gdroid        
+  https://gitlab.com/gdroid/gdroidclient/
+* f-droid       
+  https://gitlab.com/fdroid/fdroidclient
+* fdroidclassic 
+  https://git.bubu1.eu/Bubu/fdroidclassic

@@ -4,16 +4,17 @@ F-Droid-Universal-Catalog : An "App Catalog" to find, discover and download apps
 * Apps
   * [Standalone, offline android app](AndroidApp)
   * [Web server](WebServer) that has the same features as the android app to be used with a web browser.
+  * [WebService](WebService) (also running on WebServer) that other apps can use to find android apps.
   * [PC Commandline app](CliApp) that has the same features as the android app
 * [Model-Architecture](Model-Architecture)
 * [Domain](Domain)
 * [Glossar](Glossar)
 
-
 The project consists of
 
 * [Standalone, offline android app](AndroidApp)
-* [Web server](WebServer) that has the same features as the android app to be used with a web browser.
+* [Web server](WebServer) that has the same features as the android app to be used with a web browser 
+* [WebService](WebService) (also running on WebServer) that other apps can use to find android apps
 * [PC Commandline app](CliApp) that has the same features as the android app
 * several java libraries used by all apps
   * [fdroid-domain](Model-Architecture): common code for both (platform/infrastructure independent) 

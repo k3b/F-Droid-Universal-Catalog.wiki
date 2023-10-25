@@ -28,6 +28,8 @@ find, discover and download apps for your Android Smartphone or Android Tablet.
 * **[Repo](Glossar#Repo)-icon** http://localhost:8080/Repo/repo/icons/repo_100.png
   * 100 = internal database-id which repo-icon to show
 
+See also [RestWebService](RestWebService)
+
 ## Requirements
 
 * pc with a running hsqldb database

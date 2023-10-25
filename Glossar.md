@@ -12,7 +12,7 @@
   * Each app has a [Repo](Glossar#Repo) independent unique [Packagename](Glossar#Packagename)
   * An [App](Glossar#App) can have one or more [Version](Glossar#Version)s
 * <a name='App-Compatibility'>**[App-Compatibility]**</a>
-  * Determine if an [App](Glossar#App)-[Version](Glossar#Version) (or [APK-File](Glossar#APK-File) can run on your android-device. 
+  * Determine if an [App](Glossar#App)-[Version](Glossar#Version) (or [APK-File](Glossar#APK-File)) can run on your android-device. 
   * [NativeCode](Glossar#NativeCode) : Is hardware's [microprocessor](https://en.wikipedia.org/wiki/Microprocessor) (or
     [cpu](https://en.wikipedia.org/wiki/Central_processing_unit)) compatible with the device?
   * [MinSdk](Glossar#MinSdk): Does "Minimal Required Android Version" match ?
@@ -94,6 +94,7 @@
   * A special type of Service used to/from persist Database-Entity to database-table
   * ... contains a platform-independent java-interface
   * ... is implemented by platform-specific code
+* <a name='RestWebService'>**[RestWebService]**</a> Is a special type of [Service](Glossar##Service) that can be invoked via the internet.
 * <a name='Service'>**[Service]**</a> (Java) :
   * used when more than one Entity-type are used/combined.
   * usually platform independant
