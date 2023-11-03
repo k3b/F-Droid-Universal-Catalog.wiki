@@ -54,8 +54,9 @@
 * <a name='JSON-Entity'>**[JSON-Entity]**</a> (Java) an [Entity](Glossar#Entity) that can be persisted 
   to/from the [JSON](Glossar#JSON) file format including relation specific informations.
   JSON-Entities are used to import a [Repo-Catalog](Glossar#Repo-Catalog) from a [Repo](Glossar#Repo). 
+* <a name='Locale'>**[Locale]**</a> or language of the [Localized](Glossar#Localized) translation of an [App](Glossar#App) 
 * <a name='Localized'>**[Localized]**</a>
-  * Language specific Translation of infos about an [App](Glossar#App)
+  * [Language](Glossar#Locale) specific Translation of infos about an [App](Glossar#App)
   * Example: en(=englisch) [App](Glossar#App) summary: "Large digital clock in 24 hour format"
   * Example: de(=german or "deutsch") [App](Glossar#App) summary: "Große Digitaluhr im 24-Stunden-Format"
 * <a name='Mirror'>**[Mirror]**</a> of a [Repo](Glossar#Repo)

@@ -10,20 +10,20 @@ find, discover and download apps for your Android Smartphone or Android Tablet.
   * optional parameter c=107 : **c**=categoryid: Find only apps that belongs to categoryid=107 (=System)
   * optional parameter **pageSize** =5 : used for paging: 5 items per page. 
   * optional parameter **page** =0 : used for paging
-  * optional parameter **locales**=de,en : Display text in de (= german) and if not found in en (=english)
+  * optional parameter **[locales](Glossar#Locale)**=de,en : Display text in de (= german) and if not found in en (=english)
 * **[App](Glossar#App)-Detail** http://localhost:8080/App/app/3108?minSdk=23&locales=de,en&back=.....
   * 3108 = internal database-id which app to show
   * optional parameter **minSdk**=23 : Display only [Version](Glossar#Version)-infos that are
     at least compatible with [sdk](Glossar#MinSdk)=23 (=Android-6=Marshmallow)
   * optional parameter back=... : contains the current search-filter for the link **back** to [App](Glossar#App)-List
-  * optional parameter **locales**=de,en : Display text in de (= german) and if not found in en (=english)
+  * optional parameter **[locales](Glossar#Locale)**=de,en : Display text in de (= german) and if not found in en (=english)
 * **[App](Glossar#App)-Detail** http://localhost:8080/App/app/com.simplemobiletools.gallery.pro?minSdk=23&locales=de,en&back=.....
   * com.simplemobiletools.gallery.pro  = [Packagename](Glossar#Packagename) of app to show
   * optional parameter **minSdk**=23 : Display only [Version](Glossar#Version)-infos that are
     at least compatible with [sdk](Glossar#MinSdk)=23 (=Android-6=Marshmallow)
   * optional parameter back=... : contains the current search-filter for the link **back** to [App](Glossar#App)-List
-  * optional parameter **locales**=de,en : Display text in de (= german) and if not found in en (=english)
-* **[App](Glossar#App)-icon** http://localhost:8080/App/app/icons/com.simplemobiletools.gallery.pro.png  
+  * optional parameter **[locales](Glossar#Locale)**=de,en : Display text in de (= german) and if not found in en (=english)
+* **[App](Glossar#App)-icon** http://localhost:8080/App/app/icon/com.simplemobiletools.gallery.pro.png  
   * com.simplemobiletools.gallery.pro  = [Packagename](Glossar#Packagename) of icon to show
 * **[App](Glossar#App)-phoneScreenshot-image** http://localhost:8080/App/app/com.simplemobiletools.gallery.pro/en-US/phoneScreenshots/app_1.jpg
   * com.simplemobiletools.gallery.pro  = [Packagename](Glossar#Packagename) of app to show
@@ -32,7 +32,7 @@ find, discover and download apps for your Android Smartphone or Android Tablet.
 * **[Repo](Glossar#Repo)-List** http://localhost:8080/Repo/repo  
 * **[Repo](Glossar#Repo)-Detail** http://localhost:8080/Repo/repo/100
   * 100 = internal database-id which repo to show
-* **[Repo](Glossar#Repo)-icon** http://localhost:8080/Repo/repo/icons/repo_100.png
+* **[Repo](Glossar#Repo)-icon** http://localhost:8080/Repo/repo/icon/repo_100.png
   * 100 = internal database-id which repo-icon to show
 
 See also [RestWebService](RestWebService)
