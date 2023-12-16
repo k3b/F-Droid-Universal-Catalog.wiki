@@ -2,7 +2,7 @@
 
 * <a name='Address'>**[Address]**</a> 
   * Example: "https://f-droid.org/repo"
-  * Internet URL of a [Repo](Glossar#Repo) or [Mirror](Glossar#Mirror) where [Repo-Catalog](Glossar#Repo-Catalog) or [APK-File](Glossar#APK-File) can be downloaded
+  * Internet Base-URL of a [Repo](Glossar#Repo) or [Mirror](Glossar#Mirror) where [Repo-Catalog](Glossar#Repo-Catalog) or [APK-File](Glossar#APK-File) can be downloaded
     from.
 * <a name='APK-File'>**[APK-File]**</a>
   * An Android application file that can be installed on an Android device
@@ -40,6 +40,8 @@
 * <a name='FDroid-Domain-Model'>**[FDroid-Domain-Model]**</a> see [Domain](Glossar#Domain)
 * <a name='fdroid-v1'>**[fdroid-v1]**</a> short for [Fdroid](Glossar#Fdroid) [JSON](Glossar#JSON) catalog format "v1". 
   For details see [V1Domain page](V1Domain) 
+* <a name='fdroid-v2'>**[fdroid-v2]**</a> short for [Fdroid](Glossar#Fdroid) [JSON](Glossar#JSON) catalog format "v2".
+  For details see [V2Domain page](V2Domain)
 * <a name='index-v1.jar'>**[index-v1.jar]**</a> (alias for [zip](Glossar#zip)ed [Repo-Catalog](Glossar#Repo-Catalog) in fileformat [fdroid-v1](Glossar#fdroid-v1) )
   * Zipped-file containing the [Repo-Catalog](Glossar#Repo-Catalog). The zip contains [index-v1.json](Glossar#index-v1.json)
     * See https://en.wikipedia.org/wiki/ZIP_(file_format)
@@ -48,6 +50,12 @@
 * <a name='index-v1.json'>**[index-v1.json]**</a>  (alias for [Repo-Catalog](Glossar#Repo-Catalog) in fileformat [fdroid-v1](Glossar#fdroid-v1) )
   * contains the [fdroid-v1](Glossar#fdroid-v1) [Repo](Glossar#Repo)-Catalog in [JSON](Glossar#JSON) format.
     For details see [V1Domain page](V1Domain)
+* <a name='index-v2.jar'>**[index-v2.jar]**</a> (alias for [zip](Glossar#zip)ed [Repo-Catalog](Glossar#Repo-Catalog) in fileformat [fdroid-v2](Glossar#fdroid-v2) )
+  * Zipped-file containing the [Repo-Catalog](Glossar#Repo-Catalog). The zip contains [index-v2.json](Glossar#index-v2.json)
+    * See https://en.wikipedia.org/wiki/ZIP_(file_format)
+* <a name='index-v2.json'>**[index-v2.json]**</a>  (alias for [Repo-Catalog](Glossar#Repo-Catalog) in fileformat [fdroid-v2](Glossar#fdroid-v2) )
+  * contains the [fdroid-v2](Glossar#fdroid-v2) [Repo](Glossar#Repo)-Catalog in [JSON](Glossar#JSON) format.
+    For details see [V2Domain page](V2Domain)
 * <a name='JSON'>**[JSON]**</a> (Java) (JavaScript Object Notation)
   * Is a technical open standard file format and data interchange format that is human-readable.
   * See https://en.wikipedia.org/wiki/JSON
@@ -85,11 +93,11 @@
   * A unique Name for an Android [App](Glossar#App)
 * <a name='Repo'>**[Repo]**</a> in FDroid (analog to supermarket)
   * An Android [App](Glossar#App) Repository that contains a catalogue of Android apps
-  * Each Repo has a content-catalogfile "index-v1.jar", a ziped-file that contains "index-v1.json"
+  * Each Repo has a content-catalogfile ["index-v1.jar"](Glossar#index-v1.jar), a ziped-file that contains "index-v1.json" and in the new ["index-v2.json"](Glossar#index-v2.json) format. 
   * A [Repo](Glossar#Repo) allows to download [APK-File](Glossar#APK-File) in one or more  [Version](Glossar#Version)s
 * <a name='Repo-Catalog'>**[Repo-Catalog]**</a> in FDroid
   * contains a list off all [App](Glossar#App)s available in a [Repo](Glossar#Repo)
-  * [fdroid](Glossar#fdroid) uses [index-v1.jar](Glossar#index-v1.jar) and [index-v1.json](Glossar#index-v1.json) as catalog data.
+  * [fdroid](Glossar#fdroid) uses [index-v1.jar](Glossar#index-v1.jar), [index-v1.json](Glossar#index-v1.json) and [index-v2.json](Glossar#index-v2.json) as catalog data.
 * <a name='Repository'>**[Repository]**</a> (Architectural Pattern, Java) : 
   * A database-abstraction-layer
   * A special type of Service used to/from persist Database-Entity to database-table

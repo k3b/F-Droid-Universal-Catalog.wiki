@@ -66,3 +66,21 @@ implementations have the same column names
 
 K3b-Architecture combines practises from Domain-Driven-Design (DDD) and Onion-Architecture with the
 lowest common dominiator of java-jpa and android-room.
+
+## compatibility
+
+According to https://stackoverflow.com/questions/54129834/which-android-versions-run-which-java-versions:
+
+* jdk17 for Android14(API 34)
+* jdk11 for Android11-
+* jdk9 for Android9(Pie)-
+* jdk8 for Android8(Oreo)-
+* java-7 for Android5(Lollipop)-6(Marshmallow)
+* java-6 for Android2.3(Gingerbread)-4.4(KitKat)
+* java-5 for Android1.5(Cupcake)-2.2(Froyo )
+
+For more compatibility infos see
+
+* https://developer.android.com/build/jdks#compileSdk
+* https://developer.android.com/studio/write/java8-support
+* https://developer.android.com/studio/write/java11-default-support-table (Supported desugaring)
