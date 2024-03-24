@@ -26,6 +26,3 @@ The project consists of
   * [fdroid-v1](V1Domain) : common code for both (platform/infrastructure independent) containing 
     services and entities that can be read from FDroid-v1.jar files and converted and persisted as 
     fdroid-domain-entities
-  * room-annotations a copy of android specific annotations (facade) that can be used outside 
-    android code. The original android-room-library is in aar format and cannot be used outside of android.
-
